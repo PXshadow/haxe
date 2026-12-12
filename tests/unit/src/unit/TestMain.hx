@@ -126,9 +126,8 @@ function main() {
 	
 	TestIssues.addTestClasses("src/unit/teststd", "unit.teststd");
 	
-	#if testissues
 	TestIssues.addIssueClasses("src/unit/issues", "unit.issues");
-	#end
+	
 	// TestIssues.addIssueClasses("src/unit/hxcpp_issues", "unit.hxcpp_issues");
 
 	var runner = new Runner();
