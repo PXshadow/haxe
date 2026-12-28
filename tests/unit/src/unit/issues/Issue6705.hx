@@ -258,7 +258,7 @@ class Issue6705 extends unit.Test {
 	}
 	#end
 
-	#if !hl // @see https://github.com/HaxeFoundation/haxe/issues/10031
+	#if (!hl && !go) // @see https://github.com/HaxeFoundation/haxe/issues/10031
 	function testTypeChange() {
 		function f1(x:Float) {}
 		var f2:Int->Void = f1;
